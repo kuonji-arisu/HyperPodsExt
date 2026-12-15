@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-label="HyperPodsExt">
+  <rect width="1254" height="1254" rx="280" fill="#04082a"/>
+  <path fill="none" stroke="#02efd6" stroke-width="42" stroke-linejoin="round" d="M 434 688 H 518 L 540 646 L 579 739 L 627 574 L 674 739 L 713 646 L 736 688 H 820"/>
+  <path id="ear" fill="#fff" fill-rule="evenodd" d="M 355 897 L 355 640 Q 355 607 319 598 C 226 573 200 483 244 393 C 284 306 366 288 439 324 C 531 370 542 479 478 542 Q 451 570 451 607 L 451 897 A 48 48 0 0 1 355 897 Z M 324 402 A 20 20 0 0 0 304 437 L 366 472 A 20 20 0 0 0 386 437 Z"/>
+  <use href="#ear" transform="translate(1254 0) scale(-1 1)"/>
+</svg>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">HyperPodsExt</string>
+    <string name="description">在小米手机上用系统弹窗查看 AirPods 5 电量，在蓝牙设置中切换降噪和通透模式。</string>
+</resources>
